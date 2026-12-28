@@ -15,13 +15,7 @@
 <br/><br/>
 
 <a href="mailto:shaiksahil.2304@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/mrshaiksahil">
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.hackerrank.com/@shaiksahil_2304">
-  <img src="https://img.shields.io/badge/HackerRank-0f172a?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email%20Me-0f172a?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
